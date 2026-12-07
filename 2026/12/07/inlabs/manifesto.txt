@@ -1,0 +1,3 @@
+INLABS 2026-12-07, baixado às 10:02 (Brasília) na vmjrsp
+DO1.zip bytes=5147696 sha256=5fb9616e7a17a9f2b4aee17ae9a6fee41cb9bb9d0ff09578eedb1c6490904a51
+DO3.zip bytes=4072038 sha256=351920eb9f0e45145c5babf95484e25a193473fbeda79d6d40779429cd852b96
